@@ -14,7 +14,7 @@ There are two easy ways to have this program automatically start when you login.
 3. Go to `shell:startup` from File Explorer or Windows Run
 4. Paste Shortcut in this folder, feel free to rename
 
-# Task Scheduler
+## Task Scheduler
 1. Open Task Scheduler (`taskschd.msc`)
 2. On the Action Panel, Right click and go `Action` > `Create Basic Task`
 3. Fill the name (e.g. Minerva4) and description and press `Next`
