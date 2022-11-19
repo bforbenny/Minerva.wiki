@@ -1,1 +1,1 @@
-- (Home)[/wiki]
+- [Home](/bforbenny/Minerva/wiki)
